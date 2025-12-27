@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+body {
+  @apply bg-transparent; /* Important for the transparent window */
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+.draggable {
+  -webkit-app-region: drag;
+}
+
+button, a, input, .cursor-pointer, .no-drag {
+  -webkit-app-region: no-drag;
+}

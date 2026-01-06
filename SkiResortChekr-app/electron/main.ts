@@ -29,7 +29,7 @@ let win: BrowserWindow | null
 function createWindow() {
   win = new BrowserWindow({
     width: 600,
-    height: 200,
+    height: 400,
     frame: false,
     transparent: true,
     hasShadow: true,
